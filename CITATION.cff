@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it using these metadata."
+title: "Softer Words or Missing Facts? How LLM Judges Score Company Statements Against Regulator Records"
+abstract: "Apart Research AI x Epistemics sprint, 13-15 Nov 2026. Do LLM judges reach different verdicts when a company and a regulator describe the same incident, and does a plain-language rewrite change the verdict."
+authors:
+  - family-names: Khan
+    given-names: Abid
+repository-code: "https://github.com/LarytheLord/same-facts-softer-words"
+license: MIT
